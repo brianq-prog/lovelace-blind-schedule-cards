@@ -1,0 +1,19 @@
+# Timetable editor with three schedules
+type: custom:blind-timetable-card
+schedules:
+  - key: kitchen
+    name: Kitchen
+  - key: living_room
+    name: Living Room
+  - key: guest_bedrooms
+    name: Guest bedrooms
+    conditions: [occupied, away, holiday, halloween, christmas]
+    hint: Room occupied is checked per room, using each bedroom's own flag.
+
+---
+# Next action row on a tile card for a blind
+type: tile
+entity: cover.living_room_roller_status
+features:
+  - type: custom:blind-plan-feature
+  - type: cover-open-close

@@ -1,0 +1,6 @@
+{
+  "name": "Blind Schedule Cards",
+  "filename": "blind-schedule-cards.js",
+  "render_readme": true,
+  "homeassistant": "2025.6.0"
+}
