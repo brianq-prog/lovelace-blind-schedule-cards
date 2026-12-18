@@ -2,6 +2,10 @@
 
 Two dashboard add-ons for running motorised blinds on a monthly timetable in Home Assistant:
 
+![Blind cards showing the next action with rule pills](images/cards.png)
+
+![Timetable editor](images/editor.png)
+
 - **Blind timetable editor** (`custom:blind-timetable-card`): edit each schedule's open and close times for every month, with separate weekday and weekend times and before/after clock-change rows for March and October. Set a rule per mode (Room occupied, Guests present, Away, Holiday, Halloween, Christmas), keep notes, and switch a schedule on or off. The row that applies today is highlighted.
 - **Blind next action** (`custom:blind-plan-feature`): a card feature row that shows a blind's next scheduled action, with coloured pills for the rules affecting it.
 
